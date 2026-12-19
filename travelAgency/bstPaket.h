@@ -9,19 +9,20 @@ typedef struct nodeBSTPaket *addressBSTPaket;
 
 struct nodeBSTPaket {
     int harga;
-    adrPaket paket;
+    addressPaket paket;
     addressBSTPaket left;
     addressBSTPaket right;
 };
 
 void createBSTPaket(addressBSTPaket &root);
-addressBSTPaket alokasiNodeBSTPaket(int harga, adrPaket paket);
+addressBSTPaket alokasiNodeBSTPaket(int harga, addressPaket paket);
 void dealokasiNodeBSTPaket(addressBSTPaket &p);
 bool isEmptyBSTPaket(addressBSTPaket root);
 void insertBSTPaket(addressBSTPaket &root, addressBSTPaket p);
 addressBSTPaket findMinNodeBSTPaket(addressBSTPaket root);
 addressBSTPaket findMaxNodeBSTPaket(addressBSTPaket root);
-void deleteBSTPaket(addressBSTPaket &root, int harga, adrPaket paket, bool &berhasil);
+addressBSTPaket detachMinNodeBSTPaket(addressBSTPaket &root);
+void deleteBSTPaket(addressBSTPaket &root, int harga, addressPaket paket, bool &berhasil);
 void inorderBSTPaket(addressBSTPaket root);
 void showTermurahBSTPaket(addressBSTPaket root);
 void showTermahalBSTPaket(addressBSTPaket root);
