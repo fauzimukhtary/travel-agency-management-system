@@ -8,19 +8,20 @@ using namespace std;
 typedef struct nodeBSTDestinasi *addressBSTDestinasi;
 
 struct nodeBSTDestinasi {
-    std::string idDestinasi;
+    string idDestinasi;
     addressDestinasi destinasi;
     addressBSTDestinasi left;
     addressBSTDestinasi right;
 };
 
 void createBSTDestinasi(addressBSTDestinasi &root);
-addressBSTDestinasi alokasiNodeBSTDestinasi(std::string idDestinasi, addressDestinasi pDestinasi);
+addressBSTDestinasi alokasiNodeBSTDestinasi(string idDestinasi, addressDestinasi pDestinasi);
 void dealokasiNodeBSTDestinasi(addressBSTDestinasi &P);
 bool isEmptyBSTDestinasi(addressBSTDestinasi root);
 void insertBSTDestinasi(addressBSTDestinasi &root, addressBSTDestinasi P);
-addressBSTDestinasi searchBSTDestinasi(addressBSTDestinasi root, std::string idDestinasi);
-void deleteBSTDestinasi(addressBSTDestinasi &root, std::string idDestinasi, bool &berhasil);
+addressBSTDestinasi searchBSTDestinasi(addressBSTDestinasi root, string idDestinasi);
+addressBSTDestinasi findMinNodeBSTDestinasi(addressBSTDestinasi root);
+void deleteBSTDestinasi(addressBSTDestinasi &root, string idDestinasi, bool &berhasil);
 void inorderBSTDestinasi(addressBSTDestinasi root);
 
 #endif // BSTDESTINASI_H_INCLUDED
