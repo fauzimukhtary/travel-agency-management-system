@@ -1,0 +1,43 @@
+# depslib dependency file v1.0
+1797679897 source:d:\travelagency\main.cpp
+	<iostream>
+	"paket.h"
+	"destinasi.h"
+	"relasi.h"
+	"bstPaket.h"
+	"bstDestinasi.h"
+
+1797680181 source:d:\travelagency\paket.cpp
+	"paket.h"
+
+1797671644 d:\travelagency\paket.h
+	<iostream>
+
+1797671564 source:d:\travelagency\destinasi.cpp
+	"destinasi.h"
+
+1797671629 d:\travelagency\destinasi.h
+	<iostream>
+
+1797681585 source:d:\travelagency\relasi.cpp
+	"relasi.h"
+
+1797671753 d:\travelagency\relasi.h
+	<iostream>
+	"paket.h"
+	"destinasi.h"
+
+1797672094 source:d:\travelagency\bstdestinasi.cpp
+	"bstDestinasi.h"
+
+1797672057 d:\travelagency\bstdestinasi.h
+	<iostream>
+	"destinasi.h"
+
+1797681977 source:d:\travelagency\bstpaket.cpp
+	"bstPaket.h"
+
+1797672215 d:\travelagency\bstpaket.h
+	<iostream>
+	"paket.h"
+
