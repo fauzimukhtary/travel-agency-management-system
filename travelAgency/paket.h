@@ -4,9 +4,9 @@
 
 using namespace std;
 
-typedef struct elmPaket *address;
+typedef struct elmPaket *addressPaket;
 
-struct infotype {
+struct infotypePaket {
     string idPaket;
     string namaPaket;
     int harga;
@@ -14,26 +14,26 @@ struct infotype {
 };
 
 struct elmPaket {
-    infotype info;
-    address next;
-    address prev;
+    infotypePaket info;
+    addressPaket next;
+    addressPaket prev;
 };
 
 struct ListPaket {
-    address First;
-    address Last;
+    addressPaket First;
+    addressPaket Last;
 };
 
-void createList(ListPaket &L);
-address alokasi(infotype x);
-void dealokasi(address &P);
-bool isEmpty(ListPaket L);
-void insertLast(ListPaket &L, address P);
-void deleteFirst(ListPaket &L, address &P);
-void deleteLast(ListPaket &L, address &P);
-void deleteAfter(ListPaket &L, address Prec, address &P);
-void deletePaket(ListPaket &L, string idPaket, address &P);
-address findPaket(ListPaket L, string idPaket);
+void createListPaket(ListPaket &L);
+addressPaket alokasiPaket(infotypePaket x);
+void dealokasiPaket(addressPaket &P);
+bool isEmptyPaket(ListPaket L);
+void insertLastPaket(ListPaket &L, addressPaket P);
+void deleteFirstPaket(ListPaket &L, addressPaket &P);
+void deleteLastPaket(ListPaket &L, addressPaket &P);
+void deleteAfterPaket(ListPaket &L, addressPaket Prec, addressPaket &P);
+void deletePaket(ListPaket &L, string idPaket, addressPaket &P);
+addressPaket findPaket(ListPaket L, string idPaket);
 void showPaket(ListPaket L);
 int countPaket(ListPaket L);
 
