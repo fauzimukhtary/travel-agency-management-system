@@ -116,7 +116,7 @@ void tambahDestinasi(ListDestinasi &LD, addressBSTDestinasi &rootD, infotypeDest
     }
 }
 
-void isiDataContoh(ListPaket &LP, ListDestinasi &LD, ListRelasi &LR, addressBSTPaket &rootP, addressBSTDestinasi &rootD) {
+void isiData(ListPaket &LP, ListDestinasi &LD, ListRelasi &LR, addressBSTPaket &rootP, addressBSTDestinasi &rootD) {
     /* I.S. : LP, LD, LR, rootP, dan rootD terdefinisi (boleh kosong atau sudah berisi).
        F.S. : Data contoh (4 paket dengan harga kembar, 5 destinasi, 6 relasi) ditambahkan melalui
               tambahPaket, tambahDestinasi, dan connectRelasi. Data dengan ID yang sudah ada dilewati.
@@ -164,8 +164,6 @@ void isiDataContoh(ListPaket &LP, ListDestinasi &LD, ListRelasi &LR, addressBSTP
             }
         }
     }
-    cout << "Data contoh ditambahkan: " << jumlahP << " paket, " << jumlahD
-         << " destinasi, " << jumlahR << " relasi." << endl;
 }
 
 void bersihkanSemua(ListPaket &LP, ListDestinasi &LD, ListRelasi &LR, addressBSTPaket &rootP, addressBSTDestinasi &rootD) {
@@ -230,7 +228,7 @@ int main() {
     createBSTDestinasi(rootD);
 
     // ---- DATA CONTOH ----
-    isiDataContoh(LP, LD, LR, rootP, rootD);
+    isiData(LP, LD, LR, rootP, rootD);
 
     while (!selesai) {
         // ---- TAMPILAN MENU PER STATE ----
